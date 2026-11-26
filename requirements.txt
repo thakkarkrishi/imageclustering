@@ -1,0 +1,8 @@
+pandas
+numpy
+matplotlib
+Pillow
+torch
+transformers
+scikit-learn
+joblib
